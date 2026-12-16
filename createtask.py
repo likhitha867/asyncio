@@ -12,8 +12,8 @@ async def main():
     result1=await task1
     task3=asyncio.create_task(fetch_data(1,4))
     result2=await task2
-    print(result1,result2)
     result3=await task3
+    print(result1,result2)
     print(result3)
 
 asyncio.run(main())
